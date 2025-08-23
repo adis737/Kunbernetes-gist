@@ -12,3 +12,5 @@ Imp Topics:
 7. Monitoring/Logging Pods and nodes
 8. VIM & Nano
 9. Service Accounts, Role and Role Bindings
+
+Environment killer Coda: https://killercoda.com/killer-shell-cka/scenario/playground
